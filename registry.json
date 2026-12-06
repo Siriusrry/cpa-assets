@@ -502,27 +502,49 @@
       "name": "Codex Quota Monitor",
       "description": "Codex Quota Monitor",
       "author": "Siriusrry",
-      "version": "0.2.34",
+      "version": "0.2.35",
       "install": {
         "type": "direct",
         "artifacts": [
           {
             "goos": "linux",
             "goarch": "amd64",
-            "url": "https://github.com/Siriusrry/cpa-assets/releases/download/codex-quota-notifier/v0.2.34/codex-quota-notifier_0.2.34_linux_amd64.zip",
-            "sha256": "667a46ced33ccc097445534edf64f00bc2a1c1c2c98494d533466237739f9361",
-            "size": 6249237
+            "url": "https://github.com/Siriusrry/cpa-assets/releases/download/codex-quota-notifier/v0.2.35/codex-quota-notifier_0.2.35_linux_amd64.zip",
+            "sha256": "30072cef232386cb28a3c9d5fe4c9d08f5e301f194e81b53bbe0d7e974e2f147",
+            "size": 6262208
           },
           {
             "goos": "linux",
             "goarch": "arm64",
-            "url": "https://github.com/Siriusrry/cpa-assets/releases/download/codex-quota-notifier/v0.2.34/codex-quota-notifier_0.2.34_linux_arm64.zip",
-            "sha256": "fe7dd9a65821290cec69ed10d0deba1c09788ef5aa61e17ac567dabb24febec2",
-            "size": 5680993
+            "url": "https://github.com/Siriusrry/cpa-assets/releases/download/codex-quota-notifier/v0.2.35/codex-quota-notifier_0.2.35_linux_arm64.zip",
+            "sha256": "eb425ed593081a43a4ef5e7c67fca37da8119437cfb4d530b3ab18c514028e9a",
+            "size": 5693556
           }
         ]
       },
       "versions": [
+        {
+          "version": "0.2.34",
+          "install": {
+            "type": "direct",
+            "artifacts": [
+              {
+                "goos": "linux",
+                "goarch": "amd64",
+                "url": "https://github.com/Siriusrry/cpa-assets/releases/download/codex-quota-notifier/v0.2.34/codex-quota-notifier_0.2.34_linux_amd64.zip",
+                "sha256": "667a46ced33ccc097445534edf64f00bc2a1c1c2c98494d533466237739f9361",
+                "size": 6249237
+              },
+              {
+                "goos": "linux",
+                "goarch": "arm64",
+                "url": "https://github.com/Siriusrry/cpa-assets/releases/download/codex-quota-notifier/v0.2.34/codex-quota-notifier_0.2.34_linux_arm64.zip",
+                "sha256": "fe7dd9a65821290cec69ed10d0deba1c09788ef5aa61e17ac567dabb24febec2",
+                "size": 5680993
+              }
+            ]
+          }
+        },
         {
           "version": "0.2.33",
           "install": {
