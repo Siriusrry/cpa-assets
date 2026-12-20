@@ -166,27 +166,49 @@
       "name": "Codex Quota Guard",
       "description": "Codex Quota Guard",
       "author": "Siriusrry",
-      "version": "0.1.17",
+      "version": "0.1.18",
       "install": {
         "type": "direct",
         "artifacts": [
           {
             "goos": "linux",
             "goarch": "amd64",
-            "url": "https://github.com/Siriusrry/cpa-assets/releases/download/codex-quota-guard/v0.1.17/codex-quota-guard_0.1.17_linux_amd64.zip",
-            "sha256": "374336e4866e57f9a2125ca72044723260befa1d3fcea36912d4bd9c059c718f",
-            "size": 5591614
+            "url": "https://github.com/Siriusrry/cpa-assets/releases/download/codex-quota-guard/v0.1.18/codex-quota-guard_0.1.18_linux_amd64.zip",
+            "sha256": "987d42f45109d70c71d21d4b0894f7ff6fb0b832337de73beadc8145509b67dd",
+            "size": 5603286
           },
           {
             "goos": "linux",
             "goarch": "arm64",
-            "url": "https://github.com/Siriusrry/cpa-assets/releases/download/codex-quota-guard/v0.1.17/codex-quota-guard_0.1.17_linux_arm64.zip",
-            "sha256": "b02929f5f7b8feb9569dfe45d9c717a788beed3d3d0a81b3ffb8e5269b8d114b",
-            "size": 5072275
+            "url": "https://github.com/Siriusrry/cpa-assets/releases/download/codex-quota-guard/v0.1.18/codex-quota-guard_0.1.18_linux_arm64.zip",
+            "sha256": "843b8c8e7bdd36635fc116fabcfe8b5de2203260697521c63c08193bf4eefd7f",
+            "size": 5084276
           }
         ]
       },
       "versions": [
+        {
+          "version": "0.1.17",
+          "install": {
+            "type": "direct",
+            "artifacts": [
+              {
+                "goos": "linux",
+                "goarch": "amd64",
+                "url": "https://github.com/Siriusrry/cpa-assets/releases/download/codex-quota-guard/v0.1.17/codex-quota-guard_0.1.17_linux_amd64.zip",
+                "sha256": "374336e4866e57f9a2125ca72044723260befa1d3fcea36912d4bd9c059c718f",
+                "size": 5591614
+              },
+              {
+                "goos": "linux",
+                "goarch": "arm64",
+                "url": "https://github.com/Siriusrry/cpa-assets/releases/download/codex-quota-guard/v0.1.17/codex-quota-guard_0.1.17_linux_arm64.zip",
+                "sha256": "b02929f5f7b8feb9569dfe45d9c717a788beed3d3d0a81b3ffb8e5269b8d114b",
+                "size": 5072275
+              }
+            ]
+          }
+        },
         {
           "version": "0.1.16",
           "install": {
