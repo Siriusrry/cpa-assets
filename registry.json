@@ -6,27 +6,49 @@
       "name": "API Usage Console",
       "description": "API Usage Console",
       "author": "Siriusrry",
-      "version": "1.2.3",
+      "version": "1.3.0",
       "install": {
         "type": "direct",
         "artifacts": [
           {
             "goos": "linux",
             "goarch": "amd64",
-            "url": "https://github.com/Siriusrry/cpa-assets/releases/download/api-usage-console/v1.2.3/api-usage-console_1.2.3_linux_amd64.zip",
-            "sha256": "14c144fb4dc9635c99437e2b53d25a68f450679b63e2102aae2974b4bba4f831",
-            "size": 9129846
+            "url": "https://github.com/Siriusrry/cpa-assets/releases/download/api-usage-console/v1.3.0/api-usage-console_1.3.0_linux_amd64.zip",
+            "sha256": "d6162dd470c4657d476985dc2c1fb20422fcefc18152beb27daf862282d4c6f6",
+            "size": 9143972
           },
           {
             "goos": "linux",
             "goarch": "arm64",
-            "url": "https://github.com/Siriusrry/cpa-assets/releases/download/api-usage-console/v1.2.3/api-usage-console_1.2.3_linux_arm64.zip",
-            "sha256": "1853f3344f1b02368135291b1605eee8fa489ab58458c0137dd2195799584fed",
-            "size": 8428151
+            "url": "https://github.com/Siriusrry/cpa-assets/releases/download/api-usage-console/v1.3.0/api-usage-console_1.3.0_linux_arm64.zip",
+            "sha256": "869ac78ea01eddc08160a0a3ba8184b45a5784de5963aecfd2200cdc9510c15c",
+            "size": 8441487
           }
         ]
       },
       "versions": [
+        {
+          "version": "1.2.3",
+          "install": {
+            "type": "direct",
+            "artifacts": [
+              {
+                "goos": "linux",
+                "goarch": "amd64",
+                "url": "https://github.com/Siriusrry/cpa-assets/releases/download/api-usage-console/v1.2.3/api-usage-console_1.2.3_linux_amd64.zip",
+                "sha256": "14c144fb4dc9635c99437e2b53d25a68f450679b63e2102aae2974b4bba4f831",
+                "size": 9129846
+              },
+              {
+                "goos": "linux",
+                "goarch": "arm64",
+                "url": "https://github.com/Siriusrry/cpa-assets/releases/download/api-usage-console/v1.2.3/api-usage-console_1.2.3_linux_arm64.zip",
+                "sha256": "1853f3344f1b02368135291b1605eee8fa489ab58458c0137dd2195799584fed",
+                "size": 8428151
+              }
+            ]
+          }
+        },
         {
           "version": "1.2.2",
           "install": {
