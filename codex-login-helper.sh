@@ -1,9 +1,9 @@
 #!/bin/bash
 set -euo pipefail
 
-version='1.0.0'
-sha256_arm64='d6d9b98bed599a12ad5305226843a14a5317db2f50d36b9f2b06675f224161e1'
-sha256_amd64='ffe4271c0dcb9c159cdc4ac59620f4384021f0ab1da7c86167c7efe287b1610d'
+version='1.0.1'
+sha256_arm64='5c5094ebcc1cadd6c1b97d689df1df90658b2ea4ffc064f753bdc60472252918'
+sha256_amd64='9341f8d25517b5b85348999a3241afea81f6544c69b24be50353651a0d5fd601'
 releases='https://github.com/Siriusrry/cpa-assets/releases/download'
 
 name=codex-login-helper
